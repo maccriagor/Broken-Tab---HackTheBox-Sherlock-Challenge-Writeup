@@ -289,5 +289,4 @@ To go into further details, the pcap doesnt hold any valuable file ( or any file
 
 ---
 
-## Summary / Key Takeaways
-* [Briefly summarize what you learned from this box/challenge]
+
